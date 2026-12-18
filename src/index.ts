@@ -154,7 +154,7 @@ export class SSLMonitorMCP {
     }
 
     const url = `${rdapServer}domain/${domain}`;
-    console.log(`Querying RDAP server: ${url}`);
+    console.error(`Querying RDAP server: ${url}`);
     const response = await this.httpRequest(url);
     const data = JSON.parse(response);
 
@@ -577,6 +577,6 @@ export class SSLMonitorMCP {
       });
       server.on('error', reject);
     });
-    console.log(`MCP Stateless Streamable HTTP Server listening on port ${port}`);
+    console.error(`MCP Stateless Streamable HTTP Server listening on port ${port}`);
   }
 }
