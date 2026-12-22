@@ -1,5 +1,10 @@
 # Repository Guidelines
 
+MCP server for SSL certificate checks and domain registration lookup.
+GitHub: https://github.com/firesh/sslmon-mcp · npm: https://www.npmjs.com/package/sslmon-mcp
+
+Tools: `get_domain_info` (RDAP first, WHOIS as fallback) and `get_ssl_cert_info` (`port` defaults to 443).
+
 ## Project Structure & Module Organization
 - `src/index.ts`: MCP server (stdio + HTTP) and tools.
 - `src/run.ts`: CLI entry (`--protocol http|stdio`, `--port 3000`).
